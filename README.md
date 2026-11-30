@@ -1,6 +1,8 @@
 # GTA 6 — нарезки
 
-20 вертикальных MP4. Каждая ссылка ведёт прямо на файл.
+## Frametamer666 — 20 клипов
+
+Все ссылки ведут прямо на MP4.
 
 1. [Скачать «Занервничал»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/GTA6_clip_01_preview.mp4)
 2. [Скачать «План пошёл не так»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/GTA6_clip_02.mp4)
@@ -22,3 +24,18 @@
 18. [Скачать «Нас заметили»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/GTA6_clip_18.mp4)
 19. [Скачать «Я бы не согласился»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/GTA6_clip_19.mp4)
 20. [Скачать «Тут становится жарко»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/GTA6_clip_20.mp4)
+
+## T2x2 — 10 клипов
+
+Все ссылки ведут прямо на MP4.
+
+1. [Скачать «Бензин закончился»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_01.mp4)
+2. [Скачать «Сейф не поддался»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_02.mp4)
+3. [Скачать «Зато короткий путь»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_03.mp4)
+4. [Скачать «Джимми ты ли это»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_04.mp4)
+5. [Скачать «Тоха запредиктил»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_05.mp4)
+6. [Скачать «А понтов-то было»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_06.mp4)
+7. [Скачать «На взлётную полосу»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_07.mp4)
+8. [Скачать «Сумку забыли»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_08.mp4)
+9. [Скачать «Умрём вместе»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_09.mp4)
+10. [Скачать «Он просто на работе»](https://raw.githubusercontent.com/ILYA675267/TTWnarezki/main/t2x2/T2x2_GTA6_10.mp4)
